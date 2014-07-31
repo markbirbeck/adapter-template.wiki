@@ -3,10 +3,6 @@ The adapter wraps template modules with a standard interface:
 * `renderFile()`
 * `render()`
 
-## __express
-
-If a template engine supports the `__express()` method this will be used when calling from Express, otherwise an `__express()` method is created that will call `renderFile()`.
-
 ## renderFile
 
 If a template engine supports a method called `__express()` then it is used to provide the `renderFile()` method. If `__express()` does not exist, but `renderFile()` does, then this is used instead.

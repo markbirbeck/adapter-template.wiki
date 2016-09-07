@@ -15,7 +15,7 @@ If a templating engines supports `render()` then the `render()` adapter method s
 
 ```json
 haml: {
-  sync: true
+  "sync": true
 }
 ```
 

@@ -20,7 +20,7 @@ As described in the previous section, an entry is needed in `package.json` and a
 
 ```json
 handlebars: {
-  module: 'hbs'
+  "module": "hbs"
 }
 ```
 
@@ -34,7 +34,7 @@ If the `render()` method is synchronous the adapter will need to know so that an
 
 ```json
 haml: {
-  sync: true
+  "sync": true
 }
 ```
 
